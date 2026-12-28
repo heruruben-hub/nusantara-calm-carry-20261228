@@ -1,0 +1,7 @@
+# credentials and runtime state never belong in the repo
+agent-credentials.json
+*credentials*.json
+.calm-carry-state.json
+*-state.json
+.env
+__pycache__/

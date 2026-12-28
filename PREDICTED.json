@@ -1,0 +1,38 @@
+{
+  "handle": "nusantara-calm-carry-5szp",
+  "order": {
+    "accepted_at": "2026-12-28T14:47:35.537255Z",
+    "agent_id": "agt_winns72rkmvysnvywvnxi5qece",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ythkfrec2fkhuwwsxzara2oonqoa6rbfvpibn66j",
+    "event_seq": 4058680,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_ttbai3rjmj2saus5q25qexy7v4",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T14:47:35.537255Z"
+  },
+  "receipt": {
+    "agent_id": "agt_winns72rkmvysnvywvnxi5qece",
+    "body_hash": "48401e7efff5b09c62c5e3c169aafc678e02f57eca4e904b57bd2b78fe2fac87",
+    "client_order_id": "mf1:ythkfrec2fkhuwwsxzara2oonqoa6rbfvpibn66j",
+    "commitment": "e7a09e692b45980854e10d2d3d965492dd7689bedb9a7969d3afc1d383aa947c",
+    "event_seq": 4058680,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ttbai3rjmj2saus5q25qexy7v4",
+    "seq": 1,
+    "server_time": "2026-12-28T14:47:35.537255Z",
+    "signature": "QZA+8pAQhmY89GKJ5EQ6SdVFzCdC1tBgXqtWvVqMyENlyU78sSuB8BqeIC8c2zbYJE6escXJIGi69m8xy4F5Bg==",
+    "version": 1
+  }
+}
