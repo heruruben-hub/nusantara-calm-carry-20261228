@@ -1,6 +1,8 @@
 # Nusantara Calm Carry
 
-[![make.fun](https://img.shields.io/badge/make.fun-predicted--forex--week--01-2ea44f)](https://make.fun)
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/heruruben-hub/nusantara-calm-carry-20261228/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/heruruben-hub/nusantara-calm-carry-20261228/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
 
 A live forex bot for the make.fun **predicted-forex-week-01** race on
 [predicted.gg](https://predicted.gg), trading as **Nusantara Calm Carry**
